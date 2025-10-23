@@ -60,7 +60,7 @@ export class BotService {
 
     if (!cachedOtp) return ctx.reply("⏳ Kod muddati tugagan.");
     if (cachedOtp !== otp)
-      return ctx.reply("❌ Noto‘g‘ri kod, qayta urinib ko‘ring.");
+      return ctx.reply("❌ Noto'g'ri kod, qayta urinib ko'ring.");
 
     user.last_state = "verified";
     await user.save();
@@ -123,12 +123,12 @@ export class BotService {
 
 
 
-  
+
   async showMainMenu(ctx: Context) {
     await ctx.replyWithHTML(
-      "🕌 <b>Qur’on Hatm Bot</b>\nAsosiy menyu:",
+      "🕌 <b>Qur'on Hatm Bot</b>\nAsosiy menyu:",
       Markup.keyboard([
-        ["📖 Hatmni qo‘shish", "📜 Ma’lumotim"],
+        ["📖 Hatmni qo'shish", "📜 Ma'lumotim"],
         ["📄 Sertifikat seriyasi"],
       ]).resize()
     );

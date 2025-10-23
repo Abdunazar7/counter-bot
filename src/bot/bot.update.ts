@@ -28,13 +28,13 @@ export class BotUpdate {
   }
 
   // 📖 Hatm qo‘shish
-  @Hears("📖 Hatmni qo‘shish")
+  @Hears("📖 Hatmni qo'shish")
   async onHatim(@Ctx() ctx: Context) {
     await this.botService.incrementHatim(ctx);
   }
 
   // 📜 Ma’lumotni ko‘rish
-  @Hears("📜 Ma’lumotim")
+  @Hears("📜 Ma'lumotim")
   async onInfo(@Ctx() ctx: Context) {
     await this.botService.showInfo(ctx);
   }
